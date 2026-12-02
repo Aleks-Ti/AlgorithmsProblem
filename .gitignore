@@ -6,3 +6,10 @@ array_and_the_sum_of_the_numbers X/
 venv
 .venv
 .mypy_cache
+
+
+# Added by cargo
+
+/target
+target/
+target

@@ -1,3 +1,7 @@
+import os
+import sys
+
+
 class Solution(object):
     numpad = {
         1: None,
@@ -30,6 +34,13 @@ class Solution(object):
 
 
 if __name__ == '__main__':
+    qwer = (x**2 for x in range(10000))
+    qwer1 = [x**2 for x in range(10000)]
+    print(sys.getsizeof(qwer))
+    print(sys.getsizeof(qwer1))
+    print((qwer.__next__.__ne__))
+
+
     data_keyboard = '23'
     a = Solution()
     print(a.letterCombinations(data_keyboard))
