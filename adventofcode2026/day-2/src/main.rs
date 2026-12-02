@@ -41,9 +41,9 @@ mod tests {
         let input_3 = "vvvvvv";
         let steps_1 = find_robot_steps(input_1, MAP);
         assert!(steps_1 == 11);
-        let steps_1 = find_robot_steps(input_2, MAP);
-        assert!(steps_1 == 30);
-        let steps_1 = find_robot_steps(input_3, MAP);
-        assert!(steps_1 == 35);
+        let steps_2 = find_robot_steps(input_2, MAP);
+        assert!(steps_2 == 30);
+        let steps_3 = find_robot_steps(input_3, MAP);
+        assert!(steps_3 == 35);
     }
 }
