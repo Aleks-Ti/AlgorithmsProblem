@@ -14,9 +14,9 @@ The waypoints appear in a repeating pattern of six colors: red (r), orange (o), 
 roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv...
 ```
 
-The robot has a program (your puzzle input) which tells it which color of waypoint to go to next. The robot always goes to the very next waypoint of the indicated color. So, if the robot were at a red waypoint, an instruction of o would cause it to travel a distance of 1 (to the waypoint directly in front of it), while an instruction of r would cause it to travel a distance of 6 before it found the next red waypoint.
+The robot has a program (your puzzle input) which tells it which color of waypoint to go to next. The robot always goes to the very next waypoint of the indicated color. So, if the robot were at a `red` waypoint, an instruction of `o` would cause it to travel a distance of `1` (to the waypoint directly in front of it), while an instruction of `r` would cause it to travel a distance of `6` before it found the next `red` waypoint.
 
-For example, using ^ to mark the robot's current position, suppose the robot had a program of obbvb:
+For example, using `^` to mark the robot's current position, suppose the robot had a program of `obbvb`:
 
 ```bash
 roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
@@ -38,14 +38,16 @@ roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
                 ^ robot travels distance 5 to next blue waypoint
 ```
 
-After these instructions, the robot has traveled a total distance of 16.
+After these instructions, the robot has traveled a total distance of `16`.
 
 Here are a few more examples:
 
-A robot with program roygbv would travel a total distance of 11.
-A robot with program vbgyor would travel a total distance of 30.
-A robot with program vvvvvv would travel a total distance of 35.
-However, the robot's actual program is much longer. Starting at a red waypoint, what distance would the program cause the robot to travel?
+A robot with program `roygbv` would travel a total distance of `11`.
+A robot with program `vbgyor` would travel a total distance of `30`.
+A robot with program `vvvvvv` would travel a total distance of `35`.
+
+
+However, the robot's actual program is much longer. **Starting at a red waypoint, what distance would the program cause the robot to travel?**
 
 ## Ru
 
@@ -58,8 +60,8 @@ However, the robot's actual program is much longer. Starting at a red waypoint, 
 roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv...
 ```
 
-У робота есть программа (это входные данные вашей головоломки), которая указывает, к путевой точке какого цвета он должен перейти следующей. Робот всегда направляется к ближайшей следующей точке указанного цвета. Например, если робот находится на красной точке, инструкция o заставит его пройти расстояние 1 — до точки прямо перед ним. А при выполнении инструкции r ему придётся пройти расстояние 6, прежде чем он доберётся до следующей красной точки.
-Для примера предположим, что программа робота — obbvb. Символом ^ отмечено его текущее положение:
+У робота есть программа (это входные данные вашей головоломки), которая указывает, к путевой точке какого цвета он должен перейти следующей. Робот всегда направляется к ближайшей следующей точке указанного цвета. Например, если робот находится на `red` точке, инструкция `o` заставит его пройти расстояние `1` — до точки прямо перед ним. А при выполнении инструкции `r` ему придётся пройти расстояние `6`, прежде чем он доберётся до следующей `red` точки.
+Для примера предположим, что программа робота — `obbvb`. Символом `^` отмечено его текущее положение:
 
 ```bash
 roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
@@ -83,7 +85,7 @@ roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
 
 После выполнения этих инструкций робот преодолеет суммарное расстояние 16.
 Вот ещё несколько примеров:
-Робот с программой roygbv преодолеет суммарное расстояние 11.
-Робот с программой vbgyor преодолеет суммарное расстояние 30.
-Робот с программой vvvvvv преодолеет суммарное расстояние 35.
-Однако настоящая программа робота гораздо длиннее. Если робот начинает движение на красной путевой точке, какое расстояние он пройдёт, выполнив эту программу?
+Робот с программой `roygbv` преодолеет суммарное расстояние `11`.
+Робот с программой `vbgyor` преодолеет суммарное расстояние `30`.
+Робот с программой `vvvvvv` преодолеет суммарное расстояние `35`.
+Однако настоящая программа робота гораздо длиннее. **Если робот начинает движение на красной путевой точке, какое расстояние он пройдёт, выполнив эту программу?**
